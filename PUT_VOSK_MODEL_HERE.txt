@@ -1,0 +1,1 @@
+Put the extracted vosk-model-small-en-us-0.15 contents (am/, conf/, graph/, ivector/) in this folder.

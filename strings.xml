@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Offline Voice Control</string>
+    <string name="a11y_desc">Lets the assistant press buttons, scroll and use navigation (Home, Back, Recents, Lock) after you say your wake word. Everything runs on this device.</string>
+</resources>
